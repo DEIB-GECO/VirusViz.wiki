@@ -3,7 +3,7 @@
     * [Upload user input data](Upload-user-input-data)
     * [Input from data sources](Input-from-data-sources)
         * [Filter short sequences](Filter-short-sequences)
-    * [Choose pre-defined projects](Available-projects)
+    * [Choose example projects](Available-projects)
     * [Project management](Project-management)
     * [Specification for external services](http://genomic.elet.polimi.it/virusviz/static/#!/specification)
 * [VirusViz home page](VirusViz-home-page)
