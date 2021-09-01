@@ -22,7 +22,7 @@ we have been able to rapidly design corresponding systems for the domain of vira
 In April 2020, we proposed the [Viral Conceptual Model (VCM)](https://doi.org/10.1007/978-3-030-62522-1_29), 
 which was developed by interviewing a variety of experts of the various aspects of virus research 
 (including clinicians, epidemiologists, drug and vaccine developers). 
-In August 2020, we produced the corresponding curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://gmql.eu/virusurf/](http://geco.deib.polimi.it/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC and has a special endpoint for data deposited into GISAID [http://gmql.eu/virusurf_gisaid/](http://geco.deib.polimi.it/virusurf_gisaid/).
+In August 2020, we produced the corresponding curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://gmql.eu/virusurf/](http://gmql.eu/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC and has a special endpoint for data deposited into GISAID [http://gmql.eu/virusurf_gisaid/](http://gmql.eu/virusurf_gisaid/).
 At the beginning of 2021, we are proposing VirusViz [http://genomic.deib.polimi.it/virusviz/](http://genomic.deib.polimi.it/virusviz/), 
 an instrument to analyze, visualize and inspect viral variants of populations and sub-populations of interest.
  
@@ -43,8 +43,8 @@ The main inputs of VirusViz are:
 
 VirusViz can also be used as an interface to other systems of the same suite, 
 all of which can build the appropriate JSON project needed from VirusViz:
-- ViruSurf](http://geco.deib.polimi.it/virusurf/), i.e., a database of viral sequences allowing for metadata and variant selection;
-- [EpiSurf](http://geco.deib.polimi.it/virusurf_epitope/#epitope), i.e., a service for searching, quantifying and evaluating mutations over ranges of viral genomes, specifically corresponding to candidate epitopes.
+- ViruSurf](http://gmql.eu/virusurf/), i.e., a database of viral sequences allowing for metadata and variant selection;
+- [EpiSurf](http://gmql.eu/virusurf_epitope/#epitope), i.e., a service for searching, quantifying and evaluating mutations over ranges of viral genomes, specifically corresponding to candidate epitopes.
 
 As an additional point, for the SARS-CoV-2 virus, we can highlight interesting mutations 
 as collected into a [Knowledge Base](Knowledge-Base), which matches amino acid mutations 

@@ -1,6 +1,6 @@
 # ViruSurf
 
-[ViruSurf](http://geco.deib.polimi.it/virusurf/) is an integrated database search server for virus sequences and their variants (on the nucleotide and amino acid level). 
+[ViruSurf](http://gmql.eu/virusurf/) is an integrated database search server for virus sequences and their variants (on the nucleotide and amino acid level). 
 Complete documentation  is provided [HERE](https://github.com/DEIB-GECO/vue-metadata/wiki).
 
 The web interface allows expressing complex search queries in a simple way, freely combining conditions on drop-down menus, expressing metadata attributes and their values.
@@ -64,7 +64,7 @@ When a user selects a dataset from ViruSurf, it may be that very short (or low-q
 
 # EpiSurf
 
-[EpiSurf](http://geco.deib.polimi.it/episurf/)  is   a   Web   application   for   selecting   viral populations  of  interest  and  then  analyzing  how  their amino  acid  changes  are  distributed  along  epitopes.
+[EpiSurf](http://gmql.eu/episurf/)  is   a   Web   application   for   selecting   viral populations  of  interest  and  then  analyzing  how  their amino  acid  changes  are  distributed  along  epitopes.
 
 The web interface allows expressing complex search queries in a simple way, freely combining conditions on drop-down menus, expressing metadata attributes and their values.
 
