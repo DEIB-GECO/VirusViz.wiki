@@ -62,13 +62,13 @@ When a user selects a dataset from ViruSurf, it may be that very short (or low-q
 
 
 
-# EpiSurf
+# EpiViruSurf
 
-[EpiSurf](http://gmql.eu/episurf/)  is   a   Web   application   for   selecting   viral populations  of  interest  and  then  analyzing  how  their amino  acid  changes  are  distributed  along  epitopes.
+[EpiViruSurf](http://gmql.eu/epivirusurf/)  is   a   Web   application   for   selecting   viral populations  of  interest  and  then  analyzing  how  their amino  acid  changes  are  distributed  along  epitopes.
 
 The web interface allows expressing complex search queries in a simple way, freely combining conditions on drop-down menus, expressing metadata attributes and their values.
 
-In the figure below, showing the result table of EpiSurf (after selecting 10699 sequences and 24 epitopes), we
+In the figure below, showing the result table of EpiViruSurf (after selecting 10699 sequences and 24 epitopes), we
 highlight the three buttons that allow opening VirusViz in three different modes:
 * VirusViz Mutated Seq: for visualizing all sequences that exhibit mutations on the epitope range (i.e., the specific epitope in that row)
 * VirusViz All Population: for visualizing all sequences of the selected population (10699 in this example), by highlighting the specific epitope of the row
