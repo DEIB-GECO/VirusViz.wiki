@@ -44,7 +44,7 @@ The main inputs of VirusViz are:
 VirusViz can also be used as an interface to other systems of the same suite, 
 all of which can build the appropriate JSON project needed from VirusViz:
 - ViruSurf](http://gmql.eu/virusurf/), i.e., a database of viral sequences allowing for metadata and variant selection;
-- [EpiSurf](http://gmql.eu/virusurf_epitope/#epitope), i.e., a service for searching, quantifying and evaluating mutations over ranges of viral genomes, specifically corresponding to candidate epitopes.
+- [EpiViruSurf](http://gmql.eu/epivirusurf/), i.e., a service for searching, quantifying and evaluating mutations over ranges of viral genomes, specifically corresponding to candidate epitopes.
 
 As an additional point, for the SARS-CoV-2 virus, we can highlight interesting mutations 
 as collected into a [Knowledge Base](Knowledge-Base), which matches amino acid mutations 
