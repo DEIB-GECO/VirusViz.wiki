@@ -1,8 +1,8 @@
-[**VirusViz**](http://genomic.deib.polimi.it/virusviz/) is a Web Server for analyzing viral sequences and visualizing their variants and characteristics.
+[**VirusViz**](http://gmql.eu/virusviz/) is a Web Server for analyzing viral sequences and visualizing their variants and characteristics.
 Welcome to the Wiki Page of our application!
 
 ### Which need are we addressing?
-The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV2, 
+The pandemic outbreak of the coronavirus disease COVID-19, caused by the virus species SARS-CoV-2, 
 has created unprecedented attention towards the genetic mechanisms of viruses. 
 The sudden outbreak has also shown that the research community 
 is generally unprepared to face pandemic crises in a number of aspects, 
@@ -17,7 +17,7 @@ Thanks to our previous knowledge in human genomics (documented with our
 [conceptual model focused on human genomics](https://doi.org/10.1007/978-3-319-69904-2_26), 
 [pipeline for genomic data integration](https://ieeexplore.ieee.org/document/9104916), 
 and database for genomic sequences, searchable through the [GenoSurf Web Interface](https://doi.org/10.1093/database/baz132)),
-we have been able to rapidly design corresponding systems for the domain of viral genomics.
+we have been able to design corresponding systems for the domain of viral genomics rapidly.
 
 In April 2020, we proposed the [Viral Conceptual Model (VCM)](https://doi.org/10.1007/978-3-030-62522-1_29), 
 which was developed by interviewing a variety of experts of the various aspects of virus research 
@@ -43,7 +43,7 @@ The main inputs of VirusViz are:
 
 VirusViz can also be used as an interface to other systems of the same suite, 
 all of which can build the appropriate JSON project needed from VirusViz:
-- ViruSurf](http://gmql.eu/virusurf/), i.e., a database of viral sequences allowing for metadata and variant selection;
+- [ViruSurf](http://gmql.eu/virusurf/), i.e., a database of viral sequences allowing for metadata and variant selection;
 - [EpiViruSurf](http://gmql.eu/epivirusurf/), i.e., a service for searching, quantifying and evaluating mutations over ranges of viral genomes, specifically corresponding to candidate epitopes.
 
 As an additional point, for the SARS-CoV-2 virus, we can highlight interesting mutations 
@@ -62,8 +62,7 @@ Please use the menu on the top right corner of this WIKI home to navigate this d
 
 [VirusViz home page](VirusViz-home-page) explains the structure of the website, specifying the interactions that can be operated among the different screens.
 
-In [Demonstrative Examples](Demonstrative-Examples) 
-we provide:
+In [Demonstrative Examples](Demonstrative-Examples), we provide:
 * an explanation of our NAR submission [Manuscript examples](Manuscript-examples)
 * a **[Quick Walk-through Example](Quick-walk-through-example)**, to make users confident with a simple interaction
 
